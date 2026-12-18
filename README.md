@@ -1,8 +1,10 @@
-# DecisionPolicyAudit
+# ScoreRuleDiff
 
 Trace which binary decisions changed between two sets of saved scores. Recompute a recorded run, compare decisions by observation ID and measure how a fixed withholding budget affects remaining errors.
 
-**Version 0.1.0** · Python 3.11 or later · [MIT License](LICENSE.txt)
+**Version 1.0.0** · Python 3.11 or later · [MIT License](LICENSE.txt)
+
+The public Python API described in [docs/API.md](docs/API.md) is the compatibility baseline for version 1.0.0. Strict replay requires the same software version and original inputs. Keep the original environment for earlier records.
 
 ## Try the four-row audit
 
@@ -71,12 +73,12 @@ This is a local research tool. It works from scores and does not train models or
 
 ## Development
 
-Dayoung Ryu led the design and development of DecisionPolicyAudit. AI was used for debugging.
+Dayoung Ryu led the design and development of ScoreRuleDiff. AI was used for debugging.
 
 ## License
 
 Copyright (c) 2026 Dayoung Ryu
 
-The [MIT License](LICENSE.txt) covers the original DecisionPolicyAudit source code, documentation, synthetic examples and fixtures, tests, and benchmark code included in this repository. You may use, modify, redistribute, and sell the software. Retain the copyright and permission notices in all copies or substantial portions of the software.
+The [MIT License](LICENSE.txt) covers the original ScoreRuleDiff source code, documentation, synthetic examples and fixtures, tests, and benchmark code included in this repository. You may use, modify, redistribute, and sell the software. Retain the copyright and permission notices in all copies or substantial portions of the software.
 
 Third-party materials remain subject to their own terms. This license does not cover the underlying research datasets, patient-level or derived research records, manuscripts, or publication figures and tables.

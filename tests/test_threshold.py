@@ -2,9 +2,9 @@ import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from decision_policy_audit import AuditError, freeze, apply, load_scores
-from decision_policy_audit.threshold import policy_dict
-from decision_policy_audit.validation import encode
+from scorerulediff import AuditError, freeze, apply, load_scores
+from scorerulediff.threshold import policy_dict
+from scorerulediff.validation import encode
 from examples.fixtures import write, IDS
 
 

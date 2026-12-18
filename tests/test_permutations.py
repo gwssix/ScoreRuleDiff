@@ -6,7 +6,7 @@ from itertools import permutations
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from decision_policy_audit import apply, compare, evaluate, freeze, load_labels, load_scores
+from scorerulediff import apply, compare, evaluate, freeze, load_labels, load_scores
 from examples.fixtures import write
 
 

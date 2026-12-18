@@ -6,7 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
 
-import decision_policy_audit as dpa
+import scorerulediff as dpa
 from examples.fixtures import write
 
 
@@ -19,7 +19,7 @@ class DistributionTests(TestCase):
                          ["target", "policy", "withholding", "allow_transfer"])
 
     def test_distribution(self):
-        dist = metadata.distribution("decision-policy-audit")
+        dist = metadata.distribution("scorerulediff")
         self.assertEqual(dist.version, dpa.__version__)
         self.assertFalse(dist.requires)
         self.assertEqual(dist.metadata["Requires-Python"], ">=3.11")

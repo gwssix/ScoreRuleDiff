@@ -2,7 +2,7 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from decision_policy_audit import apply, compare, evaluate, freeze, load_labels, load_scores, replay
+from scorerulediff import apply, compare, evaluate, freeze, load_labels, load_scores, replay
 from examples.fixtures import write
 
 

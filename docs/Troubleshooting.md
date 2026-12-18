@@ -4,7 +4,7 @@ Start with a fresh, writable directory. Keep the original run and input files un
 
 | Symptom | Check | Recovery |
 |---|---|---|
-| Import fails or the reported version differs | Inspect sys.executable and decision_policy_audit.__file__ in the same shell. | Create a fresh virtual environment. Follow the [source setup](../README.md) with that interpreter, then run the example checks. |
+| Import fails or the reported version differs | Inspect sys.executable and scorerulediff.__file__ in the same shell. | Create a fresh virtual environment. Follow the [source setup](../README.md) with that interpreter, then run the example checks. |
 | FileExistsError on registration | A manifest already records a different input or specification. | Put the revised tables in a new directory, verify their origin and register that directory. |
 | Invalid keys or label mismatch | Look for duplicate or missing observations, numeric conversions of padded keys or unmatched labels. | Read keys as strings and establish a one-to-one match. Never trim the evaluation set to silence a mismatch. |
 | Transfer mismatch or overlap | Check split, cohort, group IDs, model state and score scale. | Correct the source mapping. Declare only intentional checkpoint, fold or seed changes. Preserve cohort identity. |

@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 · Unreleased
+## 1.0.0
+
+First public version of ScoreRuleDiff. The decision rules and file schemas are unchanged from the internal 0.1.0 implementation.
 
 - Freeze a cutoff from a validation sensitivity target or record a manual threshold.
 - Apply four fixed-budget rules to binary scores. Report unmet budgets and bound residual errors when a tie crosses the selection boundary.

@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "If you use DecisionPolicyAudit in your research, please cite the software as follows."
-title: "DecisionPolicyAudit"
+message: "If you use ScoreRuleDiff in your research, please cite the software as follows."
+title: "ScoreRuleDiff"
 type: software
-version: "0.1.0"
+version: "1.0.0"
 authors:
   - family-names: "Ryu"
     given-names: "Dayoung"
 license: MIT
-repository-code: "https://github.com/gwssix/DecisionPolicyAudit"
+repository-code: "https://github.com/gwssix/ScoreRuleDiff"
 abstract: "A local Python package for replaying and comparing threshold decisions and fixed-budget withholding policies on saved binary scores."
 keywords:
   - reproducibility

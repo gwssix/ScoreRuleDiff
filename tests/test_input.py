@@ -2,8 +2,8 @@ import unittest
 from tempfile import TemporaryDirectory
 from pathlib import Path
 from examples.fixtures import write, META
-from decision_policy_audit import register, load_scores, load_labels, AuditError
-from decision_policy_audit.validation import aligned
+from scorerulediff import register, load_scores, load_labels, AuditError
+from scorerulediff.validation import aligned
 
 
 class InputChecks(unittest.TestCase):

@@ -3,7 +3,7 @@ requires = ["setuptools>=80.9"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "decision-policy-audit"
+name = "scorerulediff"
 dynamic = ["version"]
 description = "Replay and compare binary decision and fixed-budget withholding policies on saved scores"
 readme = "README.md"
@@ -14,15 +14,15 @@ license-files = ["LICENSE.txt"]
 keywords = ["reproducibility", "classification", "selective prediction", "thresholds"]
 
 [tool.setuptools.dynamic]
-version = {attr = "decision_policy_audit.core.VERSION"}
+version = {attr = "scorerulediff.core.VERSION"}
 
 [tool.setuptools]
 include-package-data = false
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["decision_policy_audit"]
+include = ["scorerulediff"]
 namespaces = false
 
 [tool.setuptools.package-data]
-decision_policy_audit = ["schemas/*.json"]
+scorerulediff = ["schemas/*.json"]

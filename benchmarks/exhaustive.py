@@ -7,7 +7,7 @@ from itertools import product
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from decision_policy_audit import apply, evaluate, freeze, load_labels, load_scores
+from scorerulediff import apply, evaluate, freeze, load_labels, load_scores
 from examples.fixtures import write
 from .oracle import CUTOFF, RULES, cases
 

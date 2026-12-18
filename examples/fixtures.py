@@ -1,7 +1,7 @@
 """Small, deterministic synthetic inputs. No production data required."""
 import csv
 from pathlib import Path
-from decision_policy_audit import register
+from scorerulediff import register
 
 META = dict(task="synthetic", cohort="toy", unit="row", positive_definition="one",
             window="index", split="test", model="demo", checkpoint="v1", fold="0",

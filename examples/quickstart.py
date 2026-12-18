@@ -1,7 +1,7 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from decision_policy_audit import (
+from scorerulediff import (
     apply, compare, evaluate, freeze, load_labels, load_scores, register, replay,
 )
 

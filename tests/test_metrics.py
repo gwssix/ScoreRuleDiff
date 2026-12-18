@@ -4,7 +4,7 @@ import unittest
 from tempfile import TemporaryDirectory
 from pathlib import Path
 from examples.fixtures import write
-from decision_policy_audit import freeze, apply, load_scores, load_labels, evaluate
+from scorerulediff import freeze, apply, load_scores, load_labels, evaluate
 
 class Metrics(unittest.TestCase):
     def setUp(self):

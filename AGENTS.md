@@ -1,6 +1,6 @@
 # Repository guide
 
-Start with [README](README.md) for the runnable example and [ARCHITECTURE](ARCHITECTURE.md) for the module map. The distribution uses the source layout under `src/decision_policy_audit/`.
+Start with [README](README.md) for the runnable example and [ARCHITECTURE](ARCHITECTURE.md) for the module map. The distribution uses the source layout under `src/scorerulediff/`.
 
 ## Find the contract
 

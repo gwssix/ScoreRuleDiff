@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from tempfile import TemporaryDirectory
 from pathlib import Path
 from examples.fixtures import write
-from decision_policy_audit import apply, evaluate, freeze, load_labels, load_scores, replay
+from scorerulediff import apply, evaluate, freeze, load_labels, load_scores, replay
 
 class Reproduction(unittest.TestCase):
     def setUp(self):
@@ -51,7 +51,7 @@ class Reproduction(unittest.TestCase):
 
     def test_atomic(self):
         before=(self.run.path/"record.json").read_bytes()
-        with patch("decision_policy_audit.storage.write_table",side_effect=OSError("synthetic")):
+        with patch("scorerulediff.storage.write_table",side_effect=OSError("synthetic")):
             with self.assertRaises(OSError):
                 evaluate(self.r,self.y,out=self.root)
         self.assertFalse(list(self.root.glob(".run-*")))

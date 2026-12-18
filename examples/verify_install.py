@@ -1,4 +1,4 @@
-"""Offline acceptance checks for an installed DecisionPolicyAudit distribution.
+"""Offline acceptance checks for an installed ScoreRuleDiff distribution.
 
 Run with the installed interpreter and -I. All data are synthetic. The script
 writes one JSON object to stdout and exits with status 1 on any failed check.
@@ -20,7 +20,7 @@ TARGET = (("0001", "0.40", 1), ("0002", "0.60", 0),
 
 
 def verify(root, checks):
-    import decision_policy_audit as dpa
+    import scorerulediff as dpa
 
     def check(name, ok):
         if name in checks:

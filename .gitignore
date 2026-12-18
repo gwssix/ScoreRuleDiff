@@ -41,8 +41,8 @@ audit_example.py
 *.jsonl
 *.json
 !/examples/expected.json
-!/src/decision_policy_audit/schemas/manifest.json
-!/src/decision_policy_audit/schemas/tables.json
+!/src/scorerulediff/schemas/manifest.json
+!/src/scorerulediff/schemas/tables.json
 *.xlsx
 *.parquet
 *.pkl

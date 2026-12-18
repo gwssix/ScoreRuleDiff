@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from examples.fixtures import write, S2
-from decision_policy_audit import AuditError, freeze, apply, load_scores, load_labels, evaluate, compare, replay
+from scorerulediff import AuditError, freeze, apply, load_scores, load_labels, evaluate, compare, replay
 
 class Comparisons(unittest.TestCase):
     def setUp(self):

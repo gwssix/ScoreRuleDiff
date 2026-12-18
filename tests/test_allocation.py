@@ -1,8 +1,8 @@
 import unittest
 from decimal import Decimal as D
 from math import fsum
-from decision_policy_audit.core import AuditError, RULES
-from decision_policy_audit.withholding import allocate, budget
+from scorerulediff.core import AuditError, RULES
+from scorerulediff.withholding import allocate, budget
 
 class Weights(unittest.TestCase):
     def test_rounding(self):

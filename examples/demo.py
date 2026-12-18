@@ -1,7 +1,7 @@
 """Run after installation with python -m examples.demo."""
 from pathlib import Path
-from decision_policy_audit import apply, compare, evaluate, freeze, load_labels, load_scores, replay
-from decision_policy_audit.storage import stage
+from scorerulediff import apply, compare, evaluate, freeze, load_labels, load_scores, replay
+from scorerulediff.storage import stage
 from .fixtures import write, S2
 from .week1 import check
 

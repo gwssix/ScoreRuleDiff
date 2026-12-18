@@ -1,10 +1,10 @@
-# DecisionPolicyAudit API and file formats
+# ScoreRuleDiff API and file formats
 
 Use this reference with the [worked example](Usage.md). The package operates locally on saved binary scores. Inputs are comma-separated tables and a JSON manifest. No estimator object is required.
 
 ## Workflow
 
-Import all functions in this guide from `decision_policy_audit`. File and directory arguments accept strings or `pathlib.Path` objects. Public result types are immutable records. Obtain them through the functions below so that their validation and provenance stay intact.
+Import all functions in this guide from `scorerulediff`. File and directory arguments accept strings or `pathlib.Path` objects. Public result types are immutable records. Obtain them through the functions below so that their validation and provenance stay intact.
 
 | Stage | Inputs | Return |
 |---|---|---|

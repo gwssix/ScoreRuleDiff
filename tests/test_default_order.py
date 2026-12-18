@@ -6,8 +6,8 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import patch
 
-import decision_policy_audit as dpa
-from decision_policy_audit import comparison
+import scorerulediff as dpa
+from scorerulediff import comparison
 from examples.fixtures import write, S2
 
 

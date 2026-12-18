@@ -1,8 +1,8 @@
 """Persist four policies and compare them with a hand-calculated reference."""
 import json
 from pathlib import Path
-from decision_policy_audit import apply,evaluate,freeze,load_labels,load_scores
-from decision_policy_audit.storage import stage,write_table
+from scorerulediff import apply,evaluate,freeze,load_labels,load_scores
+from scorerulediff.storage import stage,write_table
 from .fixtures import write
 
 
