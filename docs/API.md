@@ -4,7 +4,7 @@ Use this reference with the [worked example](Usage.md). The package operates loc
 
 ## Workflow
 
-Import all functions in this guide from `scorerulediff`. File and directory arguments accept strings or `pathlib.Path` objects. Public result types are immutable records. Obtain them through the functions below so that their validation and provenance stay intact.
+Import all functions in this guide from `scorerulediff`. File and directory arguments accept strings or `pathlib.Path` objects. Obtain the immutable input records through the functions below so that their validation and provenance stay intact. Audit summaries are dictionaries.
 
 | Stage | Inputs | Return |
 |---|---|---|
@@ -15,6 +15,7 @@ Import all functions in this guide from `scorerulediff`. File and directory argu
 | `evaluate` | Rows and optional target labels | `Run` with metrics when labels are present |
 | `replay` | Saved run and the corresponding original input folders | Dictionary of checks and a validation file path |
 | `compare` | Two compatible runs and an explicit list of permitted changes | Dictionary of differences by observation |
+| [`contrast_bounds`](Contrast.md) | Two runs differing only by withholding rule | Aggregate error count differences under shared ranks |
 
 ## Input contract
 
@@ -158,6 +159,14 @@ Use only one row of this table per comparison. For a source-based replacement, d
 - `changed_fields` reports detected field changes. `changed_ids` contains binary transitions. `decision_change_rate` divides their count by N. `weight_changed_ids` identifies changes to withholding weights.
 - `introduced_fn`, `resolved_fn`, `introduced_fp` and `resolved_fp` describe binary error events from left to right. They require labels. Check `evaluated` before interpreting empty event lists.
 - With `out`, the result's `path` is a new `comparison-*` directory. `summary.json` reports counts in place of ID lists. `changes.csv` includes rows whose score, decision or weight changed. Its `delta_weight`, `delta_fn` and `delta_fp` use right minus left. The last two measure changes in residual contributions and can differ from binary event counts.
+
+## Rule contrasts in the enhanced source
+
+```python
+contrast_bounds(left, right, *, metric="remaining_fp", coupling="shared_rank", out=None)
+```
+
+For a `Run`, a run folder or a `record.json` path on each side, calculate the right-minus-left change in one remaining error count. Use `metric="remaining_fn"` for false negatives. Read `status` and `reason` before using `bounds` or `probability`. With `out`, the same dictionary is written to `<out>/<contrast_id>/contrast.json`. See [matching requirements, result fields and examples](Contrast.md). This function was added in 1.1.0.
 
 ## Failures and data handling
 

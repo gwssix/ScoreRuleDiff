@@ -5,6 +5,7 @@ from .threshold import freeze, apply
 from .metrics import evaluate
 from .replay import replay
 from .comparison import compare
+from .contrast import contrast_bounds
 
-__all__ = ["freeze", "apply", "evaluate", "replay", "compare",
+__all__ = ["freeze", "apply", "evaluate", "replay", "compare", "contrast_bounds",
            "register", "load_scores", "load_labels", "AuditError", "__version__"]

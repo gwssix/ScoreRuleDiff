@@ -43,6 +43,13 @@ audit_example.py
 !/examples/expected.json
 !/src/scorerulediff/schemas/manifest.json
 !/src/scorerulediff/schemas/tables.json
+!/src/scorerulediff/schemas/contrast.schema.json
+!/support/aggregate_data.json
+!/support/paired_data.json
+!/support/benchmark.csv
+!/support/implementation.csv
+/raw/
+/figures_new/
 *.xlsx
 *.parquet
 *.pkl

@@ -4,7 +4,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Mapping
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 SCHEMA = "1"
 RULES = ("Random", "Closest", "Highest", "Highest-below")
 Number = float | Decimal

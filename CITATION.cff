@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use ScoreRuleDiff in your research, please cite the software as follows."
 title: "ScoreRuleDiff"
 type: software
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: "Ryu"
     given-names: "Dayoung"

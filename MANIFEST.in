@@ -13,6 +13,7 @@ include benchmarks/__init__.py
 include benchmarks/exhaustive.py
 include benchmarks/oracle.py
 include docs/API.md
+include docs/Contrast.md
 include docs/Troubleshooting.md
 include docs/Usage.md
 include docs/DESIGN.md
@@ -29,6 +30,7 @@ include docs/generated/index.md
 include docs/product-specs/index.md
 include docs/references/index.md
 include examples/__init__.py
+include examples/contrast_demo.py
 include examples/demo.py
 include examples/expected.json
 include examples/fixtures.py
@@ -38,10 +40,15 @@ include examples/verify_install.py
 include examples/week1.py
 include pyproject.toml
 include src/scorerulediff/__init__.py
+include src/scorerulediff/_contrast_bounds.py
+include src/scorerulediff/_contrast_input.py
+include src/scorerulediff/_contrast_probability.py
 include src/scorerulediff/comparison.py
+include src/scorerulediff/contrast.py
 include src/scorerulediff/core.py
 include src/scorerulediff/metrics.py
 include src/scorerulediff/replay.py
+include src/scorerulediff/schemas/contrast.schema.json
 include src/scorerulediff/schemas/manifest.json
 include src/scorerulediff/schemas/tables.json
 include src/scorerulediff/storage.py
@@ -51,6 +58,9 @@ include src/scorerulediff/withholding.py
 include tests/__init__.py
 include tests/test_allocation.py
 include tests/test_compare.py
+include tests/test_contrast.py
+include tests/test_contrast_math.py
+include tests/test_contrast_validation.py
 include tests/test_default_order.py
 include tests/test_distribution.py
 include tests/test_hardening.py
@@ -60,5 +70,6 @@ include tests/test_permutations.py
 include tests/test_replay.py
 include tests/test_threshold.py
 global-exclude *.pyc *.pyo
+recursive-include support *.md *.py *.csv *.json
 prune build
 prune dist

@@ -1,0 +1,20 @@
+﻿function,source_file,start,end,sha256,evidence
+_contrast_bounds.Pair.limits,src/scorerulediff/_contrast_bounds.py,111,126,e9b453a4b98b81daef000b70c07930cf0a9d17b762e869e662c2128a3833337e,R19 R20 R22 R23 R24 R39 R49 X07
+_contrast_input.align,src/scorerulediff/_contrast_input.py,236,267,cb557d91bc33cd6bc23395d2d90245afd7a966f35a14b22b88339805d6d5ee14,R19 R20 R22 R23 R24 R39 R49 X07
+_contrast_probability.sign_mass,src/scorerulediff/_contrast_probability.py,203,228,dc31f269c488d2e57f627719c1f054b58544b822a69f358aa827e0afd76573ef,R19 R20 R21 R22 R23 R24 R39 R49 X06 X07
+comparison._indexed_changes,src/scorerulediff/comparison.py,94,100,76192e974bd892fc3ace82f2a23d574ffc76146acdfa99b7c87331e067df2595,R04 R11 R12 R18 R37 R42 X05 X11
+comparison.compare,src/scorerulediff/comparison.py,118,215,76192e974bd892fc3ace82f2a23d574ffc76146acdfa99b7c87331e067df2595,R02 R04 R11 R12 R18 R37 R42 R47 X05 X11
+contrast._decimal34,src/scorerulediff/contrast.py,14,22,f0484397bec62ad31399f7391e3834a37c851cec5e45f8b4b7b46afb6c317b5d,R21 X06
+contrast.contrast_bounds,src/scorerulediff/contrast.py,79,113,f0484397bec62ad31399f7391e3834a37c851cec5e45f8b4b7b46afb6c317b5d,R19 R20 R22 R23 R24 R39 R49 X07
+metrics._bounds,src/scorerulediff/metrics.py,16,24,c9c3b51c121da4a14ef9fe89cc737e0e608263f1c9d3ae74b17aa531f9f770c7,R03 R04 R16 R17 R25 R26 R27 R36 R38 R39 X04
+metrics.evaluate,src/scorerulediff/metrics.py,50,59,c9c3b51c121da4a14ef9fe89cc737e0e608263f1c9d3ae74b17aa531f9f770c7,R02 R47
+metrics.summarize,src/scorerulediff/metrics.py,27,47,c9c3b51c121da4a14ef9fe89cc737e0e608263f1c9d3ae74b17aa531f9f770c7,R03 R04 R16 R17 R25 R26 R27 R36 R38 R39 X04
+replay.check_files,src/scorerulediff/replay.py,67,69,b66f4ab50bac710ffb5e454c01ece96ddc5a0077419c813d733261cf2741bc52,X11
+replay.rebuild,src/scorerulediff/replay.py,84,104,b66f4ab50bac710ffb5e454c01ece96ddc5a0077419c813d733261cf2741bc52,X11
+replay.replay,src/scorerulediff/replay.py,107,145,b66f4ab50bac710ffb5e454c01ece96ddc5a0077419c813d733261cf2741bc52,R02 R47 X11
+threshold.apply,src/scorerulediff/threshold.py,60,71,0179f42d094c3fbd0e8d100453ee17506f582e8806994d38bc159a37aae19377,R02 R05 R06 R47 X05
+threshold.check_transfer,src/scorerulediff/threshold.py,38,57,0179f42d094c3fbd0e8d100453ee17506f582e8806994d38bc159a37aae19377,R05 R06 X05
+threshold.freeze,src/scorerulediff/threshold.py,13,35,0179f42d094c3fbd0e8d100453ee17506f582e8806994d38bc159a37aae19377,R02 R05 R06 R47 X05
+validation.register,src/scorerulediff/validation.py,106,121,fc62e79fa6a435038d7e15adeecf8e8405fe9a77b150c9ff6182926d06ddac09,R02 R47
+withholding.allocate,src/scorerulediff/withholding.py,17,49,9f5d068f2c18a480b8b288d48902ff0850bf3b8fdf2fc1465b33649efd547e06,R02 R03 R04 R16 R17 R25 R26 R27 R36 R38 R39 R47 X04
+withholding.budget,src/scorerulediff/withholding.py,10,14,9f5d068f2c18a480b8b288d48902ff0850bf3b8fdf2fc1465b33649efd547e06,R03 R04 R16 R17 R25 R26 R27 R36 R38 R39 X04

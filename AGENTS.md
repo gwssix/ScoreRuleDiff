@@ -12,6 +12,7 @@ Start with [README](README.md) for the runnable example and [ARCHITECTURE](ARCHI
 | Metrics and denominators | [API](docs/API.md) | [Metric tests](tests/test_metrics.py) |
 | Storage and replay | [Reliability](docs/RELIABILITY.md) | [Replay tests](tests/test_replay.py) |
 | Paired comparisons | [Design principles](docs/design-docs/core-beliefs.md) | [Comparison tests](tests/test_compare.py) |
+| Shared-rank contrasts | [Contrast guide](docs/Contrast.md) | [API](tests/test_contrast.py), [input validation](tests/test_contrast_validation.py) and [exact calculations](tests/test_contrast_math.py) |
 | Distribution content | [Project metadata](pyproject.toml) | [Distribution tests](tests/test_distribution.py) |
 
 ## Working rules
